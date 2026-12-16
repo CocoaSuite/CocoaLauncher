@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "apps": [
+    {
+      "id": "cut",
+      "name": "Cocoa Cut",
+      "suite": "Creative",
+      "description": "Video editing",
+      "web": "https://cocoasuite.github.io/cocoacut/",
+      "native": "zip",
+      "color": "#693E2C"
+    },
+    {
+      "id": "tune",
+      "name": "Cocoa Tune",
+      "suite": "Creative",
+      "description": "Music player",
+      "web": "https://cocoasuite.github.io/cocoatune/",
+      "native": "zip",
+      "color": "#D70C0C"
+    },
+    {
+      "id": "surface",
+      "name": "Cocoa Surface",
+      "suite": "Creative",
+      "description": "3D texture painting",
+      "web": "https://cocoasuite.github.io/cocoasuite/surface/",
+      "native": "electron",
+      "color": "#FFCD15"
+    },
+    {
+      "id": "candid",
+      "name": "Cocoa Candid",
+      "suite": "Creative",
+      "description": "Screen recording and streaming",
+      "native": "zip",
+      "color": "#D9467A"
+    },
+    {
+      "id": "author",
+      "name": "Cocoa Author",
+      "suite": "Workspace",
+      "description": "Document editor",
+      "web": "https://cocoasuite.github.io/cocoasuite/author/",
+      "native": "electron"
+    },
+    {
+      "id": "shot",
+      "name": "Cocoa Shot",
+      "suite": "Workspace",
+      "description": "Photo editing",
+      "web": "https://cocoasuite.github.io/cocoasuite/shot/",
+      "native": "electron"
+    },
+    {
+      "id": "desk",
+      "name": "Cocoa Desk",
+      "suite": "Workspace",
+      "description": "Personal organiser",
+      "web": "https://cocoasuite.github.io/cocoasuite/desk/",
+      "native": "nsis"
+    },
+    {
+      "id": "canvas",
+      "name": "Cocoa Canvas",
+      "suite": "Workspace",
+      "description": "Vector design",
+      "web": "https://cocoasuite.github.io/cocoacanvas/",
+      "native": "portable"
+    },
+    {
+      "id": "air",
+      "name": "Cocoa Air",
+      "suite": "Workspace",
+      "description": "File sharing",
+      "web": "https://cocoaair.onrender.com/"
+    },
+    {
+      "id": "notes",
+      "name": "Cocoa Notes",
+      "suite": "Workspace",
+      "description": "Notes and lists",
+      "web": "https://cocoasuite.github.io/CocoaNotes/"
+    },
+    {
+      "id": "read",
+      "name": "Cocoa Read",
+      "suite": "Workspace",
+      "description": "E-book reader",
+      "web": "https://cocoasuite.github.io/CocoaRead/"
+    },
+    {
+      "id": "convert",
+      "name": "Cocoa Convert",
+      "suite": "Workspace",
+      "description": "File conversion",
+      "web": "https://cocoasuite.github.io/CocoaConvert/"
+    },
+    {
+      "id": "worlds",
+      "name": "Cocoa Materials",
+      "suite": "Creative",
+      "description": "3D material library",
+      "web": "https://cocoasuite.github.io/CocoaWorlds/"
+    }
+  ]
+}
