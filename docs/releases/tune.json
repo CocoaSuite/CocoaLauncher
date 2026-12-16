@@ -1,0 +1,29 @@
+{
+  "assets": [
+    {
+      "name": "CocoaTune-0.1.0-win.zip",
+      "size": 111246902,
+      "digest": "sha256:f9d20f8cc543addf576bf9aa861b54ee591326674d4ad970308166293a768762",
+      "browser_download_url": "https://github.com/CocoaSuite/cocoatune/releases/download/latest/CocoaTune-0.1.0-win.zip"
+    },
+    {
+      "name": "CocoaTune-Windows.exe",
+      "size": 81750409,
+      "digest": "sha256:69cecbb5f836007609245d8d87bdde108a74dd2ae3b5fd94e6d5eca9b7a36f1d",
+      "browser_download_url": "https://github.com/CocoaSuite/cocoatune/releases/download/latest/CocoaTune-Windows.exe"
+    },
+    {
+      "name": "CocoaTune-Windows.zip",
+      "size": 111248292,
+      "digest": "sha256:6c49af60a258b8b9c0e9bb0abb8c1fca266ef033aa29c30e24436448667e4f4d",
+      "browser_download_url": "https://github.com/CocoaSuite/cocoatune/releases/download/latest/CocoaTune-Windows.zip"
+    },
+    {
+      "name": "CocoaTune.Setup.0.1.0.exe",
+      "size": 81749388,
+      "digest": "sha256:7d885215854916485221729ce1d74fa05dcecb60870ddeb72fc0bb39001b9349",
+      "browser_download_url": "https://github.com/CocoaSuite/cocoatune/releases/download/latest/CocoaTune.Setup.0.1.0.exe"
+    }
+  ],
+  "tag_name": "latest"
+}

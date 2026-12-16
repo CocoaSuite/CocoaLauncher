@@ -1,0 +1,11 @@
+{
+  "assets": [
+    {
+      "name": "CocoaSurface-Setup-0.1.0.exe",
+      "size": 121559309,
+      "digest": "sha256:9417dcfb329c52d7ee20f8de10d185f4e030feb96da230e6b2055101c851cb5a",
+      "browser_download_url": "https://github.com/CocoaSuite/CocoaSurface/releases/download/v0.1.0/CocoaSurface-Setup-0.1.0.exe"
+    }
+  ],
+  "tag_name": "v0.1.0"
+}

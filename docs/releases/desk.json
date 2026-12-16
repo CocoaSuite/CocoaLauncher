@@ -1,0 +1,11 @@
+{
+  "assets": [
+    {
+      "name": "CocoaDesk_0.4.1_x64-setup.exe",
+      "size": 5812113,
+      "digest": "sha256:0a64bd8fb8f6354a96852bf402b79616c47bacc77e2c5839ae6255577980d572",
+      "browser_download_url": "https://github.com/CocoaSuite/CocoaDesk/releases/download/v0.4.1/CocoaDesk_0.4.1_x64-setup.exe"
+    }
+  ],
+  "tag_name": "v0.4.1"
+}

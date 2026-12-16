@@ -1,0 +1,11 @@
+{
+  "assets": [
+    {
+      "name": "CocoaAuthor.Setup.1.4.2.exe",
+      "size": 125926309,
+      "digest": "sha256:6054c3bc6433e058833b903d3711e32d667b600a912c0e8942fad622460bb3a1",
+      "browser_download_url": "https://github.com/CocoaSuite/CocoaAuthor/releases/download/v1.4.2/CocoaAuthor.Setup.1.4.2.exe"
+    }
+  ],
+  "tag_name": "v1.4.2"
+}

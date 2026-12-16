@@ -1,0 +1,11 @@
+{
+  "assets": [
+    {
+      "name": "CocoaShot.Setup.1.9.2.exe",
+      "size": 161025558,
+      "digest": "sha256:56b001940576b9ffa8bef3002dee19f53fbf8bb03b98337d5c58d22f8802095b",
+      "browser_download_url": "https://github.com/CocoaSuite/CocoaShot/releases/download/v1.9.2/CocoaShot.Setup.1.9.2.exe"
+    }
+  ],
+  "tag_name": "v1.9.2"
+}

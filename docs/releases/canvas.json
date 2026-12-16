@@ -1,0 +1,17 @@
+{
+  "assets": [
+    {
+      "name": "CocoaCanvas-Windows-x64-Portable.exe",
+      "size": 110867133,
+      "digest": "sha256:1421ec502dbfa37be0d2034c2e3697414e9c1a5d85dc2300ed3d10503d19b4a5",
+      "browser_download_url": "https://github.com/CocoaSuite/cocoacanvas/releases/download/desktop-v1.6.0/CocoaCanvas-Windows-x64-Portable.exe"
+    },
+    {
+      "name": "CocoaCanvas-Windows-x64-Setup.exe",
+      "size": 121811910,
+      "digest": "sha256:159fa35c7e2b0eefe8c9ea08ff1a57b33d4f0b6faee191f77b4b1ce3c395e040",
+      "browser_download_url": "https://github.com/CocoaSuite/cocoacanvas/releases/download/desktop-v1.6.0/CocoaCanvas-Windows-x64-Setup.exe"
+    }
+  ],
+  "tag_name": "desktop-v1.6.0"
+}

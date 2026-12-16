@@ -1,0 +1,17 @@
+{
+  "assets": [
+    {
+      "name": "CocoaCandid-0.1.2-windows-x64-portable.zip",
+      "size": 43843743,
+      "digest": "sha256:27959da5dfb5585c0f2254e74521d07facfdf41bd8d4f9c2523591bf25c73583",
+      "browser_download_url": "https://github.com/CocoaSuite/CocoaCandid/releases/download/v0.1.2/CocoaCandid-0.1.2-windows-x64-portable.zip"
+    },
+    {
+      "name": "CocoaCandid-0.1.2-windows-x64-setup.exe",
+      "size": 52751012,
+      "digest": "sha256:78d95ed6eb5cc2e14dd9a6607a66ab3697934032930392f6c1f86423074df730",
+      "browser_download_url": "https://github.com/CocoaSuite/CocoaCandid/releases/download/v0.1.2/CocoaCandid-0.1.2-windows-x64-setup.exe"
+    }
+  ],
+  "tag_name": "v0.1.2"
+}
